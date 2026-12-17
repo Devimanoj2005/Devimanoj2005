@@ -62,10 +62,8 @@ alt="GitHub Streak" />
 <br/><br/>
 
 <img
-src="https://github-readme-activity-graph.vercel.app/graph?username=Devimanoj2005&theme=onedark&radius=8&area=true&hide_border=true"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Devimanoj2005&theme=onedark&radius=8&area=true&hide_border=true"
 alt="Activity Graph" />
-
-</div>
 
 ---
 
